@@ -1,6 +1,4 @@
 ﻿using System;
-using System.Runtime.Intrinsics.Arm;
-using System.Runtime.Intrinsics.X86;
 
 class HaloGeneric
 {
